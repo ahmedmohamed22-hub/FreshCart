@@ -1,0 +1,24 @@
+1-get specific category
+
+2- 3- endpoints for sub category
+
+
+3- 2 endpoints for brands
+
+
+4- [Authentication] -forget pass - verify reset code - update pass - reset pass - update logged user data - get all users -verify token
+
+
+5- 3- wishlist endpoints
+
+
+6- user address 4-endpoints
+
+
+7- 5- cart endpoints {done}
+
+
+8- 6- reviews endpoints
+
+
+9- 5- order endpoints

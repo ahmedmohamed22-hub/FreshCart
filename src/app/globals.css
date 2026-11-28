@@ -1,0 +1,98 @@
+/** Purpose: Global visual system: imports Tailwind CSS 4 and defines theme tokens, accessibility, and carousel styles. */
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@theme {
+  --color-primary: #18b65a;
+  --color-primary-dark: #128a47;
+  --color-navy: #111b2d;
+  --color-mint: #f1fbf5;
+  --color-violet: #7b3ff2;
+}
+
+body {
+  color: #172033;
+  background: #fff;
+}
+
+::selection {
+  color: #fff;
+  background: #18b65a;
+}
+
+:focus-visible {
+  outline: 2px solid #18b65a;
+  outline-offset: 3px;
+}
+
+input:not([type='checkbox']):focus-visible {
+  outline: none;
+  outline-offset: 0;
+}
+
+/* Keep Sonner notifications consistent even when Tailwind utility styles are overridden. */
+[data-sonner-toaster][data-y-position='top'] {
+  top: 1rem !important;
+}
+
+[data-sonner-toaster][data-x-position='center'] {
+  left: 50% !important;
+  right: auto !important;
+  transform: translateX(-50%) !important;
+}
+
+[data-sonner-toast] {
+  color: #fff !important;
+  background: #111827 !important;
+  border: 1px solid #111827 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 10px 25px rgb(15 23 42 / 18%) !important;
+}
+
+[data-sonner-toast] [data-title] {
+  color: #fff !important;
+}
+
+[data-sonner-toast] [data-description] {
+  color: rgb(255 255 255 / 80%) !important;
+}
+
+.swiper-pagination-bullet {
+  width: 9px !important;
+  height: 9px !important;
+  background: white !important;
+  opacity: 0.55 !important;
+}
+.swiper-pagination-bullet-active {
+  opacity: 1 !important;
+}
+.swiper-button-prev {
+  margin-left: 10px !important;
+}
+.swiper-button-next {
+  margin-right: 10px;
+}
+.swiper-button-next,
+.swiper-button-prev {
+  background-color: white !important;
+  width: 38px !important;
+  height: 38px !important;
+  border-radius: 50% !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.swiper-navigation-icon {
+  color: var(--color-primary);
+  width: 10px !important;
+}
