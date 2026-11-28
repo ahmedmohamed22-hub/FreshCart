@@ -11,7 +11,7 @@ async function wishlistRequest(path = '', init: RequestInit = {}) {
   try {
     token = await getMyToken();
   } catch {
-    token = undefined;
+    token = null;
   }
   if (!token) return { ok: false, message: 'Please sign in to view your wishlist.' };
   try {
