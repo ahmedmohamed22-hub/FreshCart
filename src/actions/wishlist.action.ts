@@ -7,7 +7,7 @@ const API = `${ROUTE_API_V1}/wishlist`;
 
 
 async function wishlistRequest(path = '', init: RequestInit = {}) {
-  let token: string | undefined;
+let token: string | null = null;
   try {
     token = await getMyToken();
   } catch {
